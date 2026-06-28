@@ -18,22 +18,17 @@ Day to day I'm a senior engineer on a regulated, multi-tenant healthcare SaaS, w
 
 ### Featured builds
 
-> Links go live as I publish each repo.
-
-**Agentic SRE Observability Platform**
+**Agentic SRE Observability Platform** — [Repo](https://github.com/samit9495/agentic-observability-platform)
 End-to-end agentic observability: anomaly detection → incident correlation → 4-agent Gemini triage (RAG over runbooks) → React dashboard. Driven test-first to 98.75% coverage / 246 tests behind a 5-job CI gate.
 *Python · FastAPI · Gemini · React · TypeScript · Docker*
-<!-- Add when public: [Repo](URL) · [Demo](URL) -->
 
-**HR Compensation Analytics Platform**
+**HR Compensation Analytics Platform** — [Repo](https://github.com/samit9495/hr-compensation-analytics)
 Full-stack comp-analytics for a 10,000-employee org: compa-ratio / range-penetration / percentile analytics via SQL window functions, with an AI-assisted React dashboard. 99% test coverage; deployed to Fly.io + Vercel.
 *Python · FastAPI · SQLAlchemy · React · TanStack · Recharts*
-<!-- Add when public: [Repo](URL) · [Live demo](URL) -->
 
-**GitaFlow — Autonomous AI Content Engine**
+**GitaFlow — Autonomous AI Content Engine** — [Repo](https://github.com/samit9495/GitaFlow)
 A 7-stage multi-LLM pipeline that turns each of 701 Bhagavad Gita verses into video: RAG-grounded scripts, local voice-clone TTS, local diffusion art, and Whisper captions on a swappable model layer.
 *Python · Gemini/Claude/GPT · LlamaIndex + ChromaDB · local ML*
-<!-- Add when public: [Repo](URL) -->
 
 ---
 
